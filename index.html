@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SOLENA — сезонная кухня, живой огонь и вечера со вкусом.">
+  <meta name="theme-color" content="#171a16">
+  <title>SOLENA — не просто ужин</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <div class="announcement"><span class="live-dot"></span> СЕЗОННОЕ МЕНЮ · ОТКРЫТЫЙ ОГОНЬ · ХОРОШИЕ ЛЮДИ <span class="announcement-right">FRANKFURT AM MAIN / EST. 2026</span></div>
+
+  <header class="header">
+    <div class="header-links header-links-left" aria-label="Основные разделы">
+      <a href="#about"><span>01</span> ИДЕЯ</a>
+      <a href="#menu"><span>02</span> МЕНЮ</a>
+    </div>
+
+    <a class="logo" href="#home" aria-label="SOLENA — на главную">SOLENA<span class="logo-dot">.</span></a>
+
+    <div class="header-right">
+      <div class="header-links header-links-right" aria-label="Дополнительные разделы">
+        <a href="#story"><span>03</span> ПРОСТРАНСТВО</a>
+        <a href="#contacts"><span>04</span> КОНТАКТЫ</a>
+      </div>
+      <div class="header-actions">
+        <button class="cart-button" id="open-cart" aria-label="Открыть корзину"><span class="cart-label">ЗАКАЗ</span><span id="cart-count">0</span></button>
+        <a class="button button-acid header-book" href="#booking">ЗАБРОНИРОВАТЬ <span>↗</span></a>
+      </div>
+      <button class="menu-toggle" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span></button>
+    </div>
+
+    <nav class="nav" aria-label="Мобильная навигация">
+      <a href="#about"><span>01</span> ИДЕЯ</a>
+      <a href="#menu"><span>02</span> МЕНЮ</a>
+      <a href="#story"><span>03</span> ПРОСТРАНСТВО</a>
+      <a href="#contacts"><span>04</span> КОНТАКТЫ</a>
+      <a href="#booking">ЗАБРОНИРОВАТЬ ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-photo" aria-hidden="true"></div>
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-content">
+        <p class="eyebrow light"><span class="eyebrow-line"></span> RESTAURANT / KITCHEN / BAR</p>
+        <h1>Не просто<br>ужин<span class="hero-period">.</span><br><em>Событие.</em></h1>
+        <p class="hero-copy">Сезонные продукты. Живой огонь. Вечера, которые не хочется заканчивать.</p>
+        <div class="hero-buttons"><a class="button button-acid" href="#menu">СМОТРЕТЬ МЕНЮ <span>↗</span></a><a class="text-link light-link" href="#about">УЗНАТЬ SOLENA <span>↓</span></a></div>
+      </div>
+      <div class="hero-stamp"><span>GOOD<br>FOOD</span><b>✳</b><span>GOOD<br>MOOD</span></div>
+      <div class="hero-side-note">MADE FOR LONG NIGHTS — 50°06' N / 8°41' E</div>
+      <div class="hero-note"><span>01 — 04</span><span>КУХНЯ БЕЗ ЛИШНИХ ПРАВИЛ</span><span>↓ SCROLL TO EXPLORE</span></div>
+    </section>
+
+    <div class="ticker" aria-label="Философия SOLENA"><div class="ticker-track"><span>СЕЗОННОСТЬ</span><b>✳</b><span>ЖИВОЙ ОГОНЬ</span><b>✳</b><span>ЧЕСТНЫЙ ВКУС</span><b>✳</b><span>ДОЛГИЕ ВЕЧЕРА</span><b>✳</b><span>СЕЗОННОСТЬ</span><b>✳</b><span>ЖИВОЙ ОГОНЬ</span><b>✳</b><span>ЧЕСТНЫЙ ВКУС</span><b>✳</b><span>ДОЛГИЕ ВЕЧЕРА</span><b>✳</b></div></div>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker"><span>01</span> / НАША ИДЕЯ</div>
+      <div class="intro-grid">
+        <h2 class="reveal">Всё просто.<br><em>Именно поэтому<br>это особенное.</em></h2>
+        <div class="intro-copy reveal"><p class="large-copy">Еда — это повод собраться. Всё остальное мы уже подготовили.</p><p class="muted">Берём лучшее у сезона, добавляем огонь, щепотку любопытства и не мешаем хорошим продуктам быть собой. Без пафоса. С характером.</p><a class="under-link" href="#story">ПОЧУВСТВОВАТЬ АТМОСФЕРУ <span>↗</span></a></div>
+      </div>
+      <div class="intro-bottom"><span>01 / INGREDIENTS FIRST</span><span>LOCAL WHEN POSSIBLE · ALWAYS SEASONAL</span></div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-wrap">
+        <div class="menu-heading reveal"><div><div class="section-kicker"><span>02</span> / ИЗ ПЕЧИ И СЕЗОНА</div><h2>Меню без<br><em>скучных решений.</em></h2></div><div class="menu-side-copy"><span class="menu-count">06 <i>ПОЗИЦИЙ</i></span><p>Небольшое меню.<br>Большое внимание к деталям.</p></div></div>
+        <div class="filters" role="group" aria-label="Категории меню">
+          <button class="filter active" data-filter="all">ВСЁ <span>06</span></button><button class="filter" data-filter="starter">ЗАКУСКИ</button><button class="filter" data-filter="main">ОСНОВНОЕ</button><button class="filter" data-filter="dessert">ДЕСЕРТЫ</button><button class="filter" data-filter="drink">НАПИТКИ</button>
+        </div>
+        <div class="menu-grid" id="menu-grid">
+          <article class="dish-card reveal" data-category="starter" data-id="burrata" data-name="Буррата и томаты" data-price="14">
+            <div class="dish-image img-burrata"><span class="dish-tag">FAVOURITE / 01</span><button class="add-button" aria-label="Добавить Буррату и томаты">+</button></div><div class="dish-info"><div><h3>Буррата и томаты</h3><p>Спелые томаты, базилик, оливковое масло</p></div><strong>14 <small>€</small></strong></div>
+          </article>
+          <article class="dish-card reveal" data-category="starter" data-id="carrot" data-name="Морковь на огне" data-price="11">
+            <div class="dish-image img-carrot"><span class="dish-tag">FROM THE FIRE / 02</span><button class="add-button" aria-label="Добавить Морковь на огне">+</button></div><div class="dish-info"><div><h3>Морковь на огне</h3><p>Йогурт с травами, фундук, мёд</p></div><strong>11 <small>€</small></strong></div>
+          </article>
+          <article class="dish-card reveal" data-category="main" data-id="salmon" data-name="Лосось и зелень" data-price="24">
+            <div class="dish-image img-salmon"><span class="dish-tag">JUST ARRIVED / 03</span><button class="add-button" aria-label="Добавить Лосось и зелень">+</button></div><div class="dish-info"><div><h3>Лосось и зелень</h3><p>Лосось, сезонные овощи, лимонный соус</p></div><strong>24 <small>€</small></strong></div>
+          </article>
+          <article class="dish-card reveal" data-category="main" data-id="steak" data-name="Стейк с розмарином" data-price="29">
+            <div class="dish-image img-steak"><span class="dish-tag">THE CLASSIC / 04</span><button class="add-button" aria-label="Добавить Стейк с розмарином">+</button></div><div class="dish-info"><div><h3>Стейк с розмарином</h3><p>Говядина, картофель, перечный соус</p></div><strong>29 <small>€</small></strong></div>
+          </article>
+          <article class="dish-card reveal" data-category="dessert" data-id="tart" data-name="Тарт с грушей" data-price="9">
+            <div class="dish-image img-tart"><span class="dish-tag">SWEET ENDING / 05</span><button class="add-button" aria-label="Добавить Тарт с грушей">+</button></div><div class="dish-info"><div><h3>Тарт с грушей</h3><p>Миндальный крем, ванильное мороженое</p></div><strong>9 <small>€</small></strong></div>
+          </article>
+          <article class="dish-card reveal" data-category="drink" data-id="lemonade" data-name="Домашний лимонад" data-price="6">
+            <div class="dish-image img-lemonade"><span class="dish-tag">HOUSE DRINK / 06</span><button class="add-button" aria-label="Добавить Домашний лимонад">+</button></div><div class="dish-info"><div><h3>Домашний лимонад</h3><p>Лимон, мята, немного волшебства</p></div><strong>6 <small>€</small></strong></div>
+          </article>
+        </div>
+        <div class="menu-footer"><span>* МЕНЮ И ЦЕНЫ — ДЕМОНСТРАЦИОННЫЕ</span><a href="#booking">СОБРАТЬ СВОЙ ВЕЧЕР ↗</a></div>
+      </div>
+    </section>
+
+    <section class="story section-wrap" id="story">
+      <div class="story-image reveal"><div class="story-image-label">THE PLACE TO STAY A LITTLE LONGER</div></div>
+      <div class="story-copy reveal"><div class="section-kicker"><span>03</span> / ПРОСТРАНСТВО</div><h2>Здесь время<br>немного <em>тормозит.</em></h2><p>Тёплый свет, открытая кухня и музыка, которая не мешает разговору. Забегай на быстрый ужин — оставайся до закрытия.</p><a class="under-link" href="#booking">ЗАПЛАНИРОВАТЬ ВЕЧЕР <span>↗</span></a><div class="story-coordinates">50°06' N<br>8°41' E</div></div>
+    </section>
+
+    <section class="booking-section" id="booking">
+      <div class="booking-orbit orbit-one"></div><div class="booking-orbit orbit-two"></div>
+      <div class="booking-inner">
+        <div class="section-kicker light"><span>04</span> / ТВОЙ ВЕЧЕР НАЧИНАЕТСЯ ЗДЕСЬ</div><div class="booking-layout"><div class="booking-title"><h2>Забронируй<br><em>свой момент.</em></h2><p>Хороший стол не должен ждать. Оставь детали — остальное за нами.</p><div class="booking-hours"><span>ЕЖЕДНЕВНО</span><strong>12:00 — 23:00</strong></div></div>
+          <form id="booking-form" class="booking-form">
+            <label>ТВОЁ ИМЯ<input name="name" type="text" placeholder="Например, Алекс" required minlength="2"></label>
+            <label>ТЕЛЕФОН<input name="phone" type="tel" placeholder="+49 123 456 789" required minlength="6"></label>
+            <label>ДАТА<input name="date" id="booking-date" type="date" required></label>
+            <label>ВРЕМЯ<select name="time" required><option value="">ВЫБЕРИ ВРЕМЯ</option><option>17:00</option><option>17:30</option><option>18:00</option><option>18:30</option><option>19:00</option><option>19:30</option><option>20:00</option><option>20:30</option><option>21:00</option></select></label>
+            <label>ГОСТЕЙ<select name="guests"><option>1 человек</option><option selected>2 человека</option><option>3 человека</option><option>4 человека</option><option>5 человек</option><option>6 человек</option></select></label>
+            <button class="button button-acid booking-submit" type="submit">ОТПРАВИТЬ ЗАЯВКУ <span>↗</span></button>
+          </form></div>
+        <p class="form-note">Демо-форма: заявка подтверждается на экране и сохраняется в этом браузере. Реальная отправка ресторану не настроена.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <div class="footer-top"><div><a class="logo footer-logo" href="#home">S<span>O</span>LENA<span class="logo-dot">.</span></a><p>Еда, люди, моменты.<br>Всё остальное — детали.</p></div><a class="footer-cta" href="#booking">ТВОЙ СТОЛ<br><em>ЖДЁТ ↗</em></a></div>
+    <div class="footer-bottom"><span>© 2026 SOLENA RESTAURANT</span><span>FRANKFURT AM MAIN · DAILY 12—23</span><span>HELLO@SOLENA.RESTAURANT</span></div>
+  </footer>
+
+  <div class="modal-backdrop" id="cart-modal" aria-hidden="true">
+    <section class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+      <div class="modal-head"><h2 id="cart-title">ТВОЙ ЗАКАЗ<span>.</span></h2><button class="close-modal" id="close-cart" aria-label="Закрыть">×</button></div>
+      <div id="cart-items" class="cart-items"><p class="empty-cart">Пока здесь пусто. Самое время выбрать что-нибудь вкусное.</p></div>
+      <div class="cart-total"><span>ИТОГО</span><strong id="cart-total">0 €</strong></div>
+      <button class="button button-dark checkout-button" id="checkout">ОФОРМИТЬ ЗАКАЗ <span>↗</span></button>
+      <p class="form-note dark-note">Демонстрационный заказ: оплата и доставка не подключены.</p>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
